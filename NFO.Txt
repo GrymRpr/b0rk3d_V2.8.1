@@ -1,5 +1,5 @@
 ========================================================
-                 b0rk3d  V2.8  -  RC1
+                    b0rk3d  V2.8.1
        Terminus / HorseMenu fork for RDR2 & RDO
                 For educational use only
 ========================================================
@@ -13,7 +13,7 @@ Remember: This is based in EARLY BETA Code and may not function as intended.
 ------------------------  HOW TO  ----------------------
 
  1. Unzip this package.
- 2. Drag the "b0rk3d_V2.8_DEE" folder onto your Desktop.
+ 2. Drag the b0rk3d V2.8.1 folder onto your Desktop.
  3. Launch Red Dead Redemption 2 and sit at the MAIN MENU.
  4. Open the folder and Start as Admin:  PWI-RDR2.bat
  5. The menu injects. Press  F5 to open it.
@@ -34,7 +34,29 @@ Remember: This is based in EARLY BETA Code and may not function as intended.
 
 --------------------  WHAT'S NEW & FIXED  --------------
 
-Fresh out of the workshop for V2.8:
+Fresh out of the workshop for V2.8.1:
+
+* LUA SCRIPTS - NOW SAVE THEIR SETTINGS
+Scripts keep their settings in Resources\scripts\config
+and get them back every time they load.
+
+* PLAYER WHITELIST
+Trusted players get through the protections instead of
+being blocked.
+
+* OUTFIT EDITOR - FIXED UP
+Strip-before-apply options stay set between sessions.
+Layers (ponchos too) no longer clip through each other.
+New "Identify Worn Items" button logs what you're wearing.
+The wardrobe camera works - orbit and check your outfit.
+
+* AUTO-OPEN DOORS
+Now stays on between sessions.
+
+* RECOVERY
+Debug section removed.
+
+Still new from V2.8:
 
 NAME CHANGER - REBUILT
 Three clean dropdowns instead of guesswork:
