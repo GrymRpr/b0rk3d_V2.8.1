@@ -1,0 +1,62 @@
+========================================================
+                 b0rk3d  V2.8  -  RC1
+       Terminus / HorseMenu fork for RDR2 & RDO
+                For educational use only
+========================================================
+A powerful, community-driven mod menu for
+Red Dead Redemption 2 and Red Dead Online by Rockstar Games.  
+
+     **Strictly for educational purposes.**  
+
+Remember: This is based in EARLY BETA Code and may not function as intended.
+
+------------------------  HOW TO  ----------------------
+
+ 1. Unzip this package.
+ 2. Drag the "b0rk3d_V2.8_DEE" folder onto your Desktop.
+ 3. Launch Red Dead Redemption 2 and sit at the MAIN MENU.
+ 4. Open the folder and Start as Admin:  PWI-RDR2.bat
+ 5. The menu injects. Press  F5 to open it.
+
+ Tips:
+  - Inject at the MAIN MENU, not while in-game.
+  - Nothing happens? Right-click PWI-RDR2.bat -> Run as
+    administrator (the game must run as admin too). If the
+    solo-lobby button ever fails, run the game's Launcher.exe
+    as administrator.
+  - Your antivirus may flag the injector. That's normal for
+    this kind of tool - allow it if you trust the source.
+  - Your settings and Lua scripts live in the "Resources"
+    folder sitting right next to the menu.
+  - AMD GPU Users: Try Vulkan.  I've made a few adjustments
+    and it now *Seems* to work on some AMD GPU's.
+
+
+--------------------  WHAT'S NEW & FIXED  --------------
+
+Fresh out of the workshop for V2.8:
+
+NAME CHANGER - REBUILT
+Three clean dropdowns instead of guesswork:
+- Color  (verified in-game color codes)
+- Style  (Bold, Italic, Rockstar icons)-WIP
+- Test   (experimental / GTA-style codes, incl. a two-line name trick)
+
+* SOLO / PRIVATE LOBBY - TOUGHENED UP
+startup.meta generation now makes its own folder, clears
+the read-only bit, and tells you the exact Windows error
+if something blocks it.
+
+* FLAMING HOOVES - FIXED
+Properly clears when you swap or hop off your horse. No
+more phantom flames on the wrong mount.
+
+* UNDER THE HOOD
+Lua scripts can now add real dropdowns and their own
+toolbar icons. Game patches clean themselves up on
+unload. Plus the usual code tidying.
+
+Have fun, be cool, and keep it FREE.
+b0rk3d is always free - never pay for this menu.
+GrymRpr
+========================================================
